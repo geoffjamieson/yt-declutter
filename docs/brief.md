@@ -44,11 +44,12 @@ People like me who want YouTube to be simpler, to watch videos they like in an i
 - One on/off toggle for each sidebar section (Subscriptions, You, More from YouTube, Explore, and the footer section with Report history).
 - Sections are identified by a "fingerprint," a link only that section contains, not by their position.
 - A separate toggle for the Shorts link, which shares the top section with Home.
+- A check that shows in the popup when a section's fingerprint stops matching.
 - Works in Chromium browsers. I'll test in Chrome and Brave.
 
 ## Later (not decided yet)
 
-The rest of the feature list comes from going through YouTube page by page and writing down everything I'd want to hide or change. Likely candidates are the home feed, the video page sidebar, and the daily breakage check. Publishing to the Chrome Web Store is a maybe.
+The rest of the feature list comes from going through YouTube page by page and writing down everything I'd want to hide or change. Likely candidates are the home feed, the video page sidebar, and a daily version of the breakage check. Publishing to the Chrome Web Store is a maybe.
 
 ## Out of scope
 

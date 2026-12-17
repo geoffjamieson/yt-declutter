@@ -6,7 +6,6 @@ Everything decided during the first planning session (Dec 16, 2026) that doesn't
 
 | Decision | Who | Notes |
 |---|---|---|
-| Identify sidebar sections by a fingerprint link, not by position | Claude proposed, Geoff agreed | Position breaks when YouTube adds or moves a section. First decision record. See `research/sidebar.md`. |
 | TypeScript with a Vite build | Claude recommended, Geoff chose | Plain JS with no build was the alternative. |
 | Chromium only for version 1 | Geoff | One build covers Chrome, Brave, Edge, Arc. Test in Chrome and Brave. Firefox later, maybe. |
 | Public GitHub repo from day one | Geoff | |
@@ -15,8 +14,6 @@ Everything decided during the first planning session (Dec 16, 2026) that doesn't
 | No back end or database | Geoff | Nothing in scope needs one. |
 | Small, time-boxed side project | Geoff | No fixed deadline. |
 | Project name `yt-declutter` | Geoff | Working name, easy to change. |
-
-**Proposed, not decided:** the daily breakage check reads the page with a script (does each fingerprint match exactly one section, is there a section nothing matches) instead of using AI or screenshots. AI could come in later to suggest fingerprints for new sections. Geoff's first idea was an AI routine that screenshots and maps the sidebar.
 
 ## The working loop
 
@@ -43,10 +40,8 @@ Writing style follows the global rules (no arrows, em dashes or tildes).
 
 ## Architecture starting points
 
-The common pattern for extensions like this, to explain and decide on during the architecture step:
+How hiding works is decided in `decisions/0002-attribute-and-stylesheet.md`. These are still to cover in `architecture.md`:
 
-- A **content script** runs on YouTube pages, reads saved settings, and sets one attribute per setting on the `<html>` element (for example `hide-explore="true"`).
-- A **stylesheet** hides elements only when their attribute is on, so toggling a setting needs no page reload.
 - **JavaScript only where CSS can't do the job:** turning autoplay off, redirects, editing the tab title.
 - A **popup** with the toggles, saving to extension storage.
 
@@ -60,10 +55,9 @@ Things an extension like this commonly offers, as a starting list for the page-b
 
 ## Next steps
 
-1. First commit, with the brief, the sidebar research and these notes.
-2. Architecture and the first decision records.
-3. Repo `CLAUDE.md`, then create the GitHub repo.
-4. Build the smallest working piece, an extension that only hides More from YouTube, with no popup or settings. Load it in Brave.
-5. Finish version 1. Add the popup and one saved toggle, then the other sections, then Shorts (how to target it is still open). Write tests along the way.
-6. Feature research. Go page by page in the Playwright browser (home, a video, search, a channel, Shorts) and list each distracting element, its fingerprint, and whether it gets a toggle.
-7. Write `docs/roadmap.md` from the research.
+1. Write `docs/architecture.md`.
+2. Repo `CLAUDE.md`, then create the GitHub repo.
+3. Build the smallest working piece, an extension that only hides More from YouTube, with no popup or settings. Load it in Brave.
+4. Finish version 1. Add the popup and one saved toggle, then the other sections, then Shorts (how to target it is still open), then the breakage check. Write tests along the way.
+5. Feature research. Go page by page in the Playwright browser (home, a video, search, a channel, Shorts) and list each distracting element, its fingerprint, and whether it gets a toggle.
+6. Write `docs/roadmap.md` from the research.
