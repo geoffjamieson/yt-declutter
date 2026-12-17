@@ -13,7 +13,7 @@ How yt-declutter's parts fit together and where to look when something breaks. T
 | Content script | `src/content.ts` | Runs inside the YouTube page. Reads settings and sets an attribute on the `<html>` element for each toggle that's on. |
 | Popup | `src/popup/` | The small page with the toggles. Saves choices and shows check results. |
 | Breakage check | `src/check.ts` | Counts how many sidebar sections match each fingerprint. The content script runs it. |
-| Build setup | `package.json`, `tsconfig.json`, `vite.config.ts` | Checks the TypeScript and turns `src/` and `public/` into `dist/`, the folder the browser loads. |
+| Build setup | `package.json`, `tsconfig.json`, `vite.config.ts`, `vite.popup.config.ts` | Checks the TypeScript and turns `src/` and `public/` into `dist/`, the folder the browser loads. The popup has its own config because it's a web page, not a single script. |
 | Tests | `tests/` | Unit tests for the section list, the generated CSS and the check. |
 
 Storage is the browser's own settings store. The popup and content script can't call each other's functions, so storage is how they share data. There is no server and no background script.

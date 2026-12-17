@@ -3,6 +3,7 @@
   "name": "yt-declutter",
   "version": "0.1.0",
   "description": "Hides the parts of YouTube you don't want.",
+  "action": { "default_popup": "popup.html" },
   "permissions": ["storage"],
   "content_scripts": [
     {
