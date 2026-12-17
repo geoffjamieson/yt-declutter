@@ -1,6 +1,6 @@
 import { defineConfig } from "vite";
-import { buildCss } from "./scripts/build-css";
-import { sections } from "./src/sections";
+import { buildCss } from "./scripts/build-css.ts";
+import { sections } from "./src/sections.ts";
 
 export default defineConfig({
   plugins: [

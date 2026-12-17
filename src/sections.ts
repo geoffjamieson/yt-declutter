@@ -1,11 +1,16 @@
 /** One section of YouTube's sidebar. */
 export interface SidebarSection {
-  /** Used in the attribute name, so "explore" becomes "hide-explore". */
+  /** A short name for the code to use, such as "explore". */
   id: string;
   /** The name shown next to the toggle. */
   label: string;
   /** CSS selectors for links that only this section contains. One match is enough. */
   links: string[];
+}
+
+/** The name of a section's toggle, such as "hide-explore". It's the storage key and the attribute on <html>. */
+export function toggleName(section: SidebarSection): string {
+  return `hide-${section.id}`;
 }
 
 export const sections: SidebarSection[] = [
