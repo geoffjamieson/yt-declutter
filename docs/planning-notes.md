@@ -15,16 +15,6 @@ Everything decided during the first planning session (Dec 16, 2026) that doesn't
 | Small, time-boxed side project | Geoff | No fixed deadline. |
 | Project name `yt-declutter` | Geoff | Working name, easy to change. |
 
-## The working loop
-
-Goes into the repo `CLAUDE.md` as the main rule. Geoff doesn't type the code but wants to know what every file does, why, and where to look to fix it.
-
-1. **Before code:** Claude explains the concept and the options. Geoff decides.
-2. **Code:** Claude writes one small piece, a file or function, not a whole feature.
-3. **Walkthrough:** Claude explains what each part does and why. Geoff asks questions and pushes back.
-4. **See it work:** run it in the browser or a test.
-5. **Write it down:** concepts to the learning log, decisions to the decision log, then commit.
-
 ## Planned docs
 
 - `docs/brief.md`: written and reviewed.
@@ -34,7 +24,6 @@ Goes into the repo `CLAUDE.md` as the main rule. Geoff doesn't type the code but
 - `docs/learning-log.md`: concepts as they come up, explained in plain language.
 - `docs/research/`: findings from looking at YouTube's page.
 - `README.md`: with the "AI use" section from the global CLAUDE.md.
-- `CLAUDE.md`: the working loop, the doc rules, and the build-from-scratch rule. Ask Geoff before writing it.
 
 Writing style follows the global rules (no arrows, em dashes or tildes).
 
@@ -48,7 +37,7 @@ Things an extension like this commonly offers, as a starting list for the page-b
 
 ## Next steps
 
-1. Repo `CLAUDE.md`, then create the GitHub repo.
+1. Create the GitHub repo.
 2. Build the smallest working piece, an extension that only hides More from YouTube, with no popup or settings. Load it in Brave.
 3. Finish version 1. Add the popup and one saved toggle, then the other sections, then Shorts (how to target it is still open), then the breakage check. Write tests along the way.
 4. Feature research. Go page by page in the Playwright browser (home, a video, search, a channel, Shorts) and list each distracting element, its fingerprint, and whether it gets a toggle.
