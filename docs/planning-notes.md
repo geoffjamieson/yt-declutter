@@ -36,7 +36,6 @@ Things an extension like this commonly offers, as a starting list for the page-b
 
 ## Next steps
 
-1. Build the smallest working piece, an extension that only hides More from YouTube, with no popup or settings. Load it in Brave.
-2. Finish version 1. Add the popup and one saved toggle, then the other sections, then Shorts (how to target it is still open), then the breakage check. Write tests along the way.
-3. Feature research. Go page by page in the Playwright browser (home, a video, search, a channel, Shorts) and list each distracting element, its fingerprint, and whether it gets a toggle.
-4. Write `docs/roadmap.md` from the research.
+1. Finish version 1. Add the popup and one saved toggle, then the other sections, then Shorts (how to target it is still open), then the breakage check. Write tests along the way.
+2. Feature research. Go page by page in the Playwright browser (home, a video, search, a channel, Shorts) and list each distracting element, its fingerprint, and whether it gets a toggle.
+3. Write `docs/roadmap.md` from the research.
