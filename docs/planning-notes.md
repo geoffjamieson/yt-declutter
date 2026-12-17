@@ -36,6 +36,7 @@ Things an extension like this commonly offers, as a starting list for the page-b
 
 ## Next steps
 
-1. Finish version 1. Add the other sections, and decide what Subscriptions and You do when signed out, where they share a section with Home. Then add Shorts (how to target it is still open), then the breakage check. Write tests along the way.
-2. Feature research. Go page by page in the Playwright browser (home, a video, search, a channel, Shorts) and list each distracting element, its fingerprint, and whether it gets a toggle.
-3. Write `docs/roadmap.md` from the research.
+1. Write `README.md`, including the "AI use" section. Ask Geoff which decisions to list there.
+2. Finish version 1. Add the other sections, and decide what Subscriptions and You do when signed out, where they share a section with Home. Then add Shorts (how to target it is still open), then the breakage check. Write tests along the way.
+3. Feature research. Go page by page in the Playwright browser (home, a video, search, a channel, Shorts) and list each distracting element, its fingerprint, and whether it gets a toggle.
+4. Write `docs/roadmap.md` from the research.
