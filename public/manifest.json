@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "yt-declutter",
+  "version": "0.1.0",
+  "description": "Hides the parts of YouTube you don't want.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "css": ["hide.css"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
