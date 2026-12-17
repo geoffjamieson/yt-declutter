@@ -1,6 +1,17 @@
 import { defineConfig } from "vite";
+import { buildCss } from "./scripts/build-css";
+import { sections } from "./src/sections";
 
 export default defineConfig({
+  plugins: [
+    {
+      // Creates dist/hide.css from the section list on every build.
+      name: "hide-css",
+      generateBundle() {
+        this.emitFile({ type: "asset", fileName: "hide.css", source: buildCss(sections) });
+      },
+    },
+  ],
   build: {
     target: "es2022",
     // Keep the built file readable, so it can be inspected in the browser.
