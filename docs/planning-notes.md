@@ -38,13 +38,6 @@ Goes into the repo `CLAUDE.md` as the main rule. Geoff doesn't type the code but
 
 Writing style follows the global rules (no arrows, em dashes or tildes).
 
-## Architecture starting points
-
-How hiding works is decided in `decisions/0002-attribute-and-stylesheet.md`. These are still to cover in `architecture.md`:
-
-- **JavaScript only where CSS can't do the job:** turning autoplay off, redirects, editing the tab title.
-- A **popup** with the toggles, saving to extension storage.
-
 ## Feature research inputs
 
 Things an extension like this commonly offers, as a starting list for the page-by-page research. Not a commitment to build any of them.
@@ -55,9 +48,8 @@ Things an extension like this commonly offers, as a starting list for the page-b
 
 ## Next steps
 
-1. Write `docs/architecture.md`.
-2. Repo `CLAUDE.md`, then create the GitHub repo.
-3. Build the smallest working piece, an extension that only hides More from YouTube, with no popup or settings. Load it in Brave.
-4. Finish version 1. Add the popup and one saved toggle, then the other sections, then Shorts (how to target it is still open), then the breakage check. Write tests along the way.
-5. Feature research. Go page by page in the Playwright browser (home, a video, search, a channel, Shorts) and list each distracting element, its fingerprint, and whether it gets a toggle.
-6. Write `docs/roadmap.md` from the research.
+1. Repo `CLAUDE.md`, then create the GitHub repo.
+2. Build the smallest working piece, an extension that only hides More from YouTube, with no popup or settings. Load it in Brave.
+3. Finish version 1. Add the popup and one saved toggle, then the other sections, then Shorts (how to target it is still open), then the breakage check. Write tests along the way.
+4. Feature research. Go page by page in the Playwright browser (home, a video, search, a channel, Shorts) and list each distracting element, its fingerprint, and whether it gets a toggle.
+5. Write `docs/roadmap.md` from the research.
