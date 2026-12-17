@@ -1,0 +1,14 @@
+{
+  "name": "yt-declutter",
+  "version": "0.1.0",
+  "description": "A browser extension that hides the parts of YouTube you don't want.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc && vite build"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}

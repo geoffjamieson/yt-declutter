@@ -1,6 +1,6 @@
 # Architecture
 
-How yt-declutter's parts fit together and where to look when something breaks. This describes the plan for version 1, and no code exists yet. The reasons behind it are in `decisions/`.
+How yt-declutter's parts fit together and where to look when something breaks. This describes the plan for version 1. So far only the build setup exists. The reasons behind it are in `decisions/`.
 
 ## The parts
 
@@ -12,6 +12,7 @@ How yt-declutter's parts fit together and where to look when something breaks. T
 | Content script | `src/content.ts` | Runs inside the YouTube page. Reads settings and sets an attribute on the `<html>` element for each toggle that's on. |
 | Popup | `src/popup/` | The small page with the toggles. Saves choices and shows check results. |
 | Breakage check | `src/check.ts` | Counts how many sidebar sections match each fingerprint. The content script runs it. |
+| Build setup | `package.json`, `tsconfig.json`, `vite.config.ts` | Checks the TypeScript and turns `src/` and `public/` into `dist/`, the folder the browser loads. |
 | Tests | `tests/` | Unit tests for the section list, the generated CSS and the check. |
 
 Storage is the browser's own settings store. The popup and content script can't call each other's functions, so storage is how they share data. There is no server and no background script.
@@ -48,6 +49,7 @@ Hiding is always done with CSS. JavaScript changes the page only when CSS can't 
 
 | Problem | Look at |
 |---|---|
+| A change doesn't show up | Run `npm run build`, then reload the extension and the YouTube page. |
 | One section isn't hidden | Inspect `<html>` on YouTube. If the attribute is there, the fingerprint in `src/sections.ts` no longer matches. If it's missing, look at `src/content.ts`. |
 | The wrong section is hidden | The fingerprint in `src/sections.ts` is too broad. |
 | No toggle does anything | Check that the extension is turned on, then `public/manifest.json` and `src/content.ts`. |
@@ -57,7 +59,6 @@ Hiding is always done with CSS. JavaScript changes the page only when CSS can't 
 
 ## Still to decide
 
-- **How Vite builds the extension.** Decide before the first working piece.
 - **Which storage area to use.** Settings can stay on one computer or follow the browser account. Decide when adding the popup.
 - **What's hidden on first install.** Decide when adding the popup.
 - **How to target the Shorts link.** It has no known fingerprint yet.

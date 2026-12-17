@@ -6,7 +6,6 @@ Everything decided during the first planning session (Dec 16, 2026) that doesn't
 
 | Decision | Who | Notes |
 |---|---|---|
-| TypeScript with a Vite build | Claude recommended, Geoff chose | Plain JS with no build was the alternative. |
 | Chromium only for version 1 | Geoff | One build covers Chrome, Brave, Edge, Arc. Test in Chrome and Brave. Firefox later, maybe. |
 | Public GitHub repo from day one | Geoff | |
 | Chrome Web Store | Geoff | A maybe, eventually. |
@@ -37,8 +36,7 @@ Things an extension like this commonly offers, as a starting list for the page-b
 
 ## Next steps
 
-1. Create the GitHub repo.
-2. Build the smallest working piece, an extension that only hides More from YouTube, with no popup or settings. Load it in Brave.
-3. Finish version 1. Add the popup and one saved toggle, then the other sections, then Shorts (how to target it is still open), then the breakage check. Write tests along the way.
-4. Feature research. Go page by page in the Playwright browser (home, a video, search, a channel, Shorts) and list each distracting element, its fingerprint, and whether it gets a toggle.
-5. Write `docs/roadmap.md` from the research.
+1. Build the smallest working piece, an extension that only hides More from YouTube, with no popup or settings. Load it in Brave.
+2. Finish version 1. Add the popup and one saved toggle, then the other sections, then Shorts (how to target it is still open), then the breakage check. Write tests along the way.
+3. Feature research. Go page by page in the Playwright browser (home, a video, search, a channel, Shorts) and list each distracting element, its fingerprint, and whether it gets a toggle.
+4. Write `docs/roadmap.md` from the research.
