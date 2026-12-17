@@ -34,6 +34,11 @@ Things an extension like this commonly offers, as a starting list for the page-b
 - **Video page:** recommended sidebar, end screen, cards, autoplay, live chat, playlists, comments, description, channel info, action bar, mixes, merch and ticket shelves.
 - **Site-wide:** Shorts, notifications bell, header, search results, Trending/Explore, the sidebar sections.
 
+## Notes for later
+
+- **Popup design:** it's plain on purpose. Design it once the version 1 features are done.
+- **Browser tests:** so far the built extension has been tested on the real YouTube page in a temporary, signed-out Brave profile. That's a starting point for the automated browser tests.
+
 ## Next steps
 
 1. Write `README.md`, including the "AI use" section. Ask Geoff which decisions to list there.
