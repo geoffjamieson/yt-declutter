@@ -1,6 +1,6 @@
 # Architecture
 
-How yt-declutter's parts fit together and where to look when something breaks. This describes the plan for version 1. So far only the build setup exists. The reasons behind it are in `decisions/`.
+How yt-declutter's parts fit together and where to look when something breaks. This describes version 1, which is still being built. The reasons behind it are in `decisions/`.
 
 ## The parts
 

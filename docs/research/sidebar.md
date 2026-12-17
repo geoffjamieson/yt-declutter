@@ -21,9 +21,24 @@ Notes:
 
 - **Subscriptions** also holds one link per subscribed channel (`/@...` or `/channel/...`).
 - **Explore**'s Music and Live entries are channel links, not feed links, so `/feed/storefront` is the most distinctive one.
-- **Shorts** didn't show up as a link in section 1. How to target it on its own is still open.
+- **More from YouTube** also holds YouTube Labs (`/labs`). It isn't used as a fingerprint, because the other three links already identify the section and hiding the section hides Labs too.
+- **Shorts** has no link address. Signed out, its entry in section 1 is an `a` element with `title="Shorts"` and no `href`, so the title may be a way to target it. Still to check signed in.
 - Headings are translated into the user's language, and links aren't, which is why fingerprints use links.
 - On browse pages (Home, Subscriptions, History) the sidebar is open. On a video page it moves into the ☰ menu, but it's the same element.
+
+## Signed out
+
+Checked Dec 17, 2026, on the home page. The sidebar has four sections instead of six.
+
+| # | Section | Links |
+|---|---|---|
+| 1 | Home, Shorts, Subscriptions, You and History together | `/`, `/feed/subscriptions`, `/feed/you`, `/feed/history` |
+| 2 | Explore | `/feed/storefront?bp=...`, plus channel links |
+| 3 | More from YouTube | `/premium`, `https://music.youtube.com/`, `https://www.youtubekids.com/...`, `/labs` |
+| 4 | Report history | `/reporthistory` |
+
+- Subscriptions and You share a section with Home, so hiding either one by section would hide Home too.
+- The `/feed/storefront` link has extra text on the end, so its selector should use "starts with" (`^=`), not an exact match.
 
 ## Why not position
 
